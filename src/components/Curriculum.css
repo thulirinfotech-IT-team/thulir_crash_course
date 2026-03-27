@@ -1,0 +1,109 @@
+/* Curriculum - Glassmorphism Theme */
+#curriculum {
+  background: linear-gradient(180deg, var(--primary-900) 0%, var(--primary-800) 100%);
+  position: relative;
+}
+
+/* Subtle pattern */
+#curriculum::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(78, 205, 196, 0.03) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* Module card styling */
+.curriculum-module {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  position: relative;
+  transition: all var(--transition-base);
+}
+
+.curriculum-module::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--gradient-teal);
+  border-radius: var(--radius-lg) 0 0 var(--radius-lg);
+  opacity: 0.5;
+}
+
+.curriculum-module:hover {
+  background: var(--glass-bg-hover);
+  border-color: rgba(78, 205, 196, 0.3);
+  transform: translateX(10px);
+  box-shadow: var(--shadow-lg);
+}
+
+.curriculum-module:hover::before {
+  opacity: 1;
+}
+
+/* Module title */
+.curriculum-module-title {
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: var(--accent-teal);
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Module description */
+.curriculum-module-description {
+  color: var(--white-60);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: var(--spacing-md);
+}
+
+/* Lesson list */
+.curriculum-lessons {
+  list-style: none;
+  padding: 0;
+}
+
+.curriculum-lessons li {
+  color: var(--white-60);
+  padding: 10px 0;
+  padding-left: 24px;
+  position: relative;
+  font-size: 0.95rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.curriculum-lessons li:last-child {
+  border-bottom: none;
+}
+
+.curriculum-lessons li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--accent-teal);
+  font-weight: 600;
+}
+
+/* Week badge */
+.curriculum-week {
+  display: inline-block;
+  background: rgba(78, 205, 196, 0.15);
+  color: var(--accent-teal);
+  padding: 4px 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--spacing-sm);
+}

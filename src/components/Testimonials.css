@@ -1,0 +1,106 @@
+/* Testimonials - Glassmorphism Theme */
+#testimonials {
+  background: linear-gradient(180deg, var(--primary-900) 0%, var(--primary-800) 100%);
+  position: relative;
+}
+
+/* Subtle pattern */
+#testimonials::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 30% 70%, rgba(78, 205, 196, 0.05) 0%, transparent 50%),
+              radial-gradient(circle at 70% 30%, rgba(255, 107, 107, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+/* Testimonial card */
+.testimonial-card {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xl);
+  position: relative;
+  transition: all var(--transition-base);
+}
+
+.testimonial-card::before {
+  content: '"';
+  position: absolute;
+  top: 15px;
+  left: 25px;
+  font-size: 5rem;
+  color: var(--accent-teal);
+  opacity: 0.1;
+  line-height: 1;
+  font-family: Georgia, serif;
+}
+
+.testimonial-card:hover {
+  background: var(--glass-bg-hover);
+  border-color: rgba(78, 205, 196, 0.3);
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Quote text */
+.testimonial-quote {
+  color: var(--white-80);
+  font-size: 1rem;
+  line-height: 1.8;
+  font-style: italic;
+  position: relative;
+  z-index: 1;
+}
+
+/* Author info */
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: var(--spacing-lg);
+}
+
+/* Avatar placeholder */
+.testimonial-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-full);
+  background: var(--gradient-teal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: var(--dark-900);
+  font-size: 1.1rem;
+}
+
+/* Author details */
+.testimonial-name {
+  font-weight: 600;
+  color: var(--white);
+  font-size: 1rem;
+}
+
+.testimonial-role {
+  color: var(--accent-teal);
+  font-size: 0.85rem;
+  margin-top: 2px;
+}
+
+/* Rating stars */
+.testimonial-rating {
+  display: flex;
+  gap: 4px;
+  margin-top: var(--spacing-sm);
+}
+
+.testimonial-rating span {
+  color: #fbbf24;
+  font-size: 1.1rem;
+}

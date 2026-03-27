@@ -1,0 +1,84 @@
+/* Why Join - Glassmorphism Theme */
+#why-join {
+  background: linear-gradient(180deg, var(--primary-800) 0%, var(--primary-900) 100%);
+  position: relative;
+}
+
+/* Subtle pattern */
+#why-join::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 80% 80%, rgba(255, 107, 107, 0.05) 0%, transparent 50%),
+              radial-gradient(circle at 20% 20%, rgba(78, 205, 196, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+/* Glass card styling */
+.why-join-card {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  transition: all var(--transition-base);
+}
+
+.why-join-card:hover {
+  background: var(--glass-bg-hover);
+  border-color: rgba(255, 107, 107, 0.3);
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg), var(--shadow-glow-coral);
+}
+
+/* Number styling */
+.why-join-number {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--accent-coral);
+  opacity: 0.3;
+  line-height: 1;
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Title styling */
+.why-join-title {
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: var(--white);
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Description styling */
+.why-join-description {
+  color: var(--white-60);
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+/* Feature list styling */
+.why-join-list {
+  list-style: none;
+  padding: 0;
+  margin-top: var(--spacing-md);
+}
+
+.why-join-list li {
+  color: var(--white-60);
+  padding: 8px 0;
+  padding-left: 25px;
+  position: relative;
+  font-size: 0.95rem;
+}
+
+.why-join-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--accent-coral);
+  font-weight: 600;
+}

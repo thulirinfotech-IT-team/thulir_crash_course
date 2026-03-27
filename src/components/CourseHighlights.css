@@ -1,0 +1,77 @@
+/* Course Highlights - Glassmorphism Theme */
+#highlights {
+  background: linear-gradient(180deg, var(--primary-900) 0%, var(--primary-800) 100%);
+  position: relative;
+}
+
+/* Subtle pattern */
+#highlights::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 20% 80%, rgba(78, 205, 196, 0.05) 0%, transparent 50%),
+              radial-gradient(circle at 80% 20%, rgba(255, 107, 107, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+/* Glass card for highlights */
+.highlight-card {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  position: relative;
+  overflow: hidden;
+  transition: all var(--transition-base);
+}
+
+.highlight-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradient-teal);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.highlight-card:hover {
+  background: var(--glass-bg-hover);
+  border-color: rgba(78, 205, 196, 0.3);
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg), var(--shadow-glow-teal);
+}
+
+.highlight-card:hover::before {
+  opacity: 1;
+}
+
+/* Icon styling */
+.highlight-icon {
+  color: var(--accent-teal);
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-md);
+  display: block;
+}
+
+/* Title styling */
+.highlight-title {
+  color: var(--white);
+  font-weight: 600;
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Description styling */
+.highlight-description {
+  color: var(--white-60);
+  font-size: 1rem;
+  line-height: 1.7;
+}
